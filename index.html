@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find your next favorite read at The Reading Room, an independent online bookshop.">
+  <title>The Reading Room — Books for every kind of curious</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Main navigation">
+      <a class="wordmark" href="#home" aria-label="The Reading Room home"><span class="brand-mark" aria-hidden="true">r.</span> the reading room</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#books">Books</a>
+        <a class="nav-link" href="#categories">Categories</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="cart-button" href="#books" aria-label="Shopping cart, 0 items">
+          <span aria-hidden="true">Bag</span><span class="cart-count" aria-live="polite">0</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> YOUR NEXT CHAPTER STARTS HERE</p>
+          <h1>Find a little<br> wonder on <em>every page.</em></h1>
+          <p class="hero-description">Thoughtful reads for curious minds. Explore hand-picked stories, big ideas, and the books you'll want to pass along.</p>
+          <a class="button button-dark" href="#books">Explore the shelves <span aria-hidden="true">↘</span></a>
+          <p class="hero-note">FREE SHIPPING ON ORDERS OVER $40</p>
+        </div>
+        <div class="hero-art" role="img" aria-label="A cheerful stack of books ready to be read">
+          <div class="sun-shape"></div>
+          <div class="hero-book hero-book-back"><span>THE ART OF<br>NOTICING</span><i>SMALL THINGS,<br>BIG MEANING</i></div>
+          <div class="hero-book hero-book-front"><span>FIELD<br>NOTES</span><i>A GUIDE TO<br>WONDER</i></div>
+          <div class="hero-book hero-book-bottom"><span>Somewhere,<br>Something<br>Wonderful</span></div>
+          <span class="art-sparkle sparkle-one" aria-hidden="true">✳</span>
+          <span class="art-sparkle sparkle-two" aria-hidden="true">✳</span>
+          <p class="art-caption">A GOOD BOOK IS A PLACE TO GO.</p>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#books"><span></span> SCROLL TO FIND YOUR NEXT READ</a>
+    </section>
+
+    <section class="section books-section" id="books">
+      <div class="container">
+        <div class="section-topline">
+          <div>
+            <p class="eyebrow">A FEW OF OUR FAVORITES</p>
+            <h2>Books worth <em>making time for.</em></h2>
+          </div>
+          <p class="section-intro">Good stories, fresh perspectives, and a little something for your nightstand.</p>
+        </div>
+        <div class="catalog-tools">
+          <label class="search-box">
+            <span class="visually-hidden">Search books by title</span>
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="book-search" type="search" placeholder="Search by title..." autocomplete="off">
+          </label>
+          <label class="filter-label" for="category-filter">Browse by</label>
+          <select id="category-filter" aria-label="Filter books by category">
+            <option value="all">All categories</option>
+            <option value="fiction">Fiction</option>
+            <option value="science">Science</option>
+            <option value="technology">Technology</option>
+            <option value="biography">Biography</option>
+          </select>
+        </div>
+        <p class="results-count" id="results-count" aria-live="polite"></p>
+        <div class="book-grid" id="book-grid">
+          <article class="book-card" data-category="fiction" data-title="The Midnight Library">
+            <div class="book-cover cover-midnight" role="img" aria-label="Illustrated cover of The Midnight Library">
+              <span class="cover-kicker">A NOVEL</span><span class="cover-title">THE<br>MIDNIGHT<br>LIBRARY</span><span class="cover-author">MATT HAIG</span><span class="cover-moon" aria-hidden="true"></span>
+            </div>
+            <div class="book-info"><div><p class="book-category">FICTION</p><h3>The Midnight Library</h3><p class="book-author">Matt Haig</p></div><p class="book-price">$16.99</p></div>
+            <button class="add-button" type="button" data-book="The Midnight Library">Add to bag <span aria-hidden="true">+</span></button>
+          </article>
+          <article class="book-card" data-category="science" data-title="A Brief History of Nearly Everything">
+            <div class="book-cover cover-history" role="img" aria-label="Illustrated cover of A Brief History of Nearly Everything">
+              <span class="cover-kicker">A JOURNEY THROUGH SCIENCE</span><span class="cover-title">A BRIEF<br>HISTORY OF<br>NEARLY<br>EVERYTHING</span><span class="cover-author">BILL BRYSON</span><span class="cover-orbit" aria-hidden="true"></span>
+            </div>
+            <div class="book-info"><div><p class="book-category">SCIENCE</p><h3>A Brief History of Nearly Everything</h3><p class="book-author">Bill Bryson</p></div><p class="book-price">$19.50</p></div>
+            <button class="add-button" type="button" data-book="A Brief History of Nearly Everything">Add to bag <span aria-hidden="true">+</span></button>
+          </article>
+          <article class="book-card" data-category="technology" data-title="The Creative Act">
+            <div class="book-cover cover-creative" role="img" aria-label="Illustrated cover of The Creative Act">
+              <span class="cover-kicker">A WAY OF BEING</span><span class="cover-title">THE<br>CREATIVE<br>ACT</span><span class="cover-author">RICK RUBIN</span><span class="cover-sun" aria-hidden="true"></span>
+            </div>
+            <div class="book-info"><div><p class="book-category">TECHNOLOGY</p><h3>The Creative Act</h3><p class="book-author">Rick Rubin</p></div><p class="book-price">$22.00</p></div>
+            <button class="add-button" type="button" data-book="The Creative Act">Add to bag <span aria-hidden="true">+</span></button>
+          </article>
+          <article class="book-card" data-category="biography" data-title="Educated">
+            <div class="book-cover cover-educated" role="img" aria-label="Illustrated cover of Educated">
+              <span class="cover-kicker">A MEMOIR</span><span class="cover-title">EDUCATED</span><span class="cover-author">TARA WESTOVER</span><span class="cover-mountain" aria-hidden="true"></span>
+            </div>
+            <div class="book-info"><div><p class="book-category">BIOGRAPHY</p><h3>Educated</h3><p class="book-author">Tara Westover</p></div><p class="book-price">$17.25</p></div>
+            <button class="add-button" type="button" data-book="Educated">Add to bag <span aria-hidden="true">+</span></button>
+          </article>
+          <article class="book-card" data-category="fiction" data-title="Tomorrow, and Tomorrow, and Tomorrow">
+            <div class="book-cover cover-tomorrow" role="img" aria-label="Illustrated cover of Tomorrow, and Tomorrow, and Tomorrow">
+              <span class="cover-kicker">A NOVEL</span><span class="cover-title">TOMORROW,<br>AND TOMORROW,<br>AND TOMORROW</span><span class="cover-author">GABRIELLE ZEVIN</span><span class="cover-flower" aria-hidden="true">✿</span>
+            </div>
+            <div class="book-info"><div><p class="book-category">FICTION</p><h3>Tomorrow, and Tomorrow, and Tomorrow</h3><p class="book-author">Gabrielle Zevin</p></div><p class="book-price">$18.75</p></div>
+            <button class="add-button" type="button" data-book="Tomorrow, and Tomorrow, and Tomorrow">Add to bag <span aria-hidden="true">+</span></button>
+          </article>
+          <article class="book-card" data-category="science" data-title="The Body">
+            <div class="book-cover cover-body" role="img" aria-label="Illustrated cover of The Body">
+              <span class="cover-kicker">A GUIDE FOR OCCUPANTS</span><span class="cover-title">THE<br>BODY</span><span class="cover-author">BILL BRYSON</span><span class="cover-body-art" aria-hidden="true">✺</span>
+            </div>
+            <div class="book-info"><div><p class="book-category">SCIENCE</p><h3>The Body</h3><p class="book-author">Bill Bryson</p></div><p class="book-price">$20.00</p></div>
+            <button class="add-button" type="button" data-book="The Body">Add to bag <span aria-hidden="true">+</span></button>
+          </article>
+          <article class="book-card" data-category="technology" data-title="The Design of Everyday Things">
+            <div class="book-cover cover-design" role="img" aria-label="Illustrated cover of The Design of Everyday Things">
+              <span class="cover-kicker">REVISED AND EXPANDED</span><span class="cover-title">THE DESIGN<br>OF EVERYDAY<br>THINGS</span><span class="cover-author">DON NORMAN</span><span class="cover-circle" aria-hidden="true"></span>
+            </div>
+            <div class="book-info"><div><p class="book-category">TECHNOLOGY</p><h3>The Design of Everyday Things</h3><p class="book-author">Don Norman</p></div><p class="book-price">$24.00</p></div>
+            <button class="add-button" type="button" data-book="The Design of Everyday Things">Add to bag <span aria-hidden="true">+</span></button>
+          </article>
+          <article class="book-card" data-category="biography" data-title="Crying in H Mart">
+            <div class="book-cover cover-hmart" role="img" aria-label="Illustrated cover of Crying in H Mart">
+              <span class="cover-kicker">A MEMOIR</span><span class="cover-title">CRYING<br>IN H MART</span><span class="cover-author">MICHELLE ZAUNER</span><span class="cover-flower" aria-hidden="true">✿</span>
+            </div>
+            <div class="book-info"><div><p class="book-category">BIOGRAPHY</p><h3>Crying in H Mart</h3><p class="book-author">Michelle Zauner</p></div><p class="book-price">$18.00</p></div>
+            <button class="add-button" type="button" data-book="Crying in H Mart">Add to bag <span aria-hidden="true">+</span></button>
+          </article>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>No books match your search. Try another title or category.</p>
+      </div>
+    </section>
+
+    <section class="section categories-section" id="categories">
+      <div class="container">
+        <div class="section-topline">
+          <div><p class="eyebrow">FOLLOW YOUR CURIOSITY</p><h2>Pick a <em>path.</em></h2></div>
+          <p class="section-intro">Wherever your mind wanders, there's a shelf waiting for you.</p>
+        </div>
+        <div class="category-grid">
+          <a class="category-card category-fiction" href="#books" data-category-link="fiction"><span class="category-number">01</span><span class="category-name">Fiction</span><span class="category-arrow" aria-hidden="true">↗</span></a>
+          <a class="category-card category-science" href="#books" data-category-link="science"><span class="category-number">02</span><span class="category-name">Science</span><span class="category-arrow" aria-hidden="true">↗</span></a>
+          <a class="category-card category-technology" href="#books" data-category-link="technology"><span class="category-number">03</span><span class="category-name">Technology</span><span class="category-arrow" aria-hidden="true">↗</span></a>
+          <a class="category-card category-biography" href="#books" data-category-link="biography"><span class="category-number">04</span><span class="category-name">Biography</span><span class="category-arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">A NOTE TO THE BOOKSHOP</p>
+          <h2>Need a little<br><em>help finding a book?</em></h2>
+          <p>Tell us what you love to read. Our booksellers are always happy to help you find your next favorite.</p>
+          <a class="email-link" href="mailto:hello@thereadingroom.example">hello@thereadingroom.example <span aria-hidden="true">↗</span></a>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="How should we call you?" required>
+            <span class="field-error" id="name-error"></span>
+          </div>
+          <div class="form-row">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            <span class="field-error" id="email-error"></span>
+          </div>
+          <div class="form-row">
+            <label for="message">What are you looking for?</label>
+            <textarea id="message" name="message" rows="3" placeholder="Tell us a little about the books you love..." required></textarea>
+            <span class="field-error" id="message-error"></span>
+          </div>
+          <button class="button button-yellow" type="submit">Send us a note <span aria-hidden="true">↗</span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <p class="form-note">This demo form validates your details in the browser; it doesn't send or store messages.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="wordmark" href="#home"><span class="brand-mark" aria-hidden="true">r.</span> the reading room</a>
+      <p>Good books. Good company. Always.</p>
+      <p>© <span id="year"></span> The Reading Room</p>
+    </div>
+  </footer>
+</body>
+</html>
